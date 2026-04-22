@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Search -->
+        <div class="search">
+            <input type="text" placeholder="Search city..." id="city">
+            <button onclick="getWeather()">Search</button>
+        </div>
+
+        <!-- Weather Card -->
+        <div class="card" id="weatherCard">
+
+            <h2 id="cityName">Haldwani</h2>
+            <p id="date">Wednesday</p>
+
+            <div class="main">
+                <h1 id="temp">25°</h1>
+                <p id="condition">Clear Sky</p>
+            </div>
+
+            <div class="details">
+                <div>
+                    <p>Wind</p>
+                    <h3 id="wind">10 km/h</h3>
+                </div>
+
+                <div>
+                    <p>Humidity</p>
+                    <h3 id="humidity">60%</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
